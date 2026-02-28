@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files (optional - remove if you want to include them)
+*.csv
+*.pkl
+*.zip
+
+# OS
+.DS_Store
